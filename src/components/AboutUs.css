@@ -1,0 +1,39 @@
+/* components/AboutUs.css */
+.about-page {
+    padding: 20px;
+  }
+  
+  .vision-mission-values {
+    margin-bottom: 20px;
+  }
+  
+  .vision-mission-values img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin-bottom: 15px;
+  }
+  
+  .content-box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .content-box h3 {
+    margin-top: 0;
+  }
+  
+  .about-images {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .about-images img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+  }

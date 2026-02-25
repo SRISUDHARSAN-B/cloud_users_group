@@ -1,0 +1,32 @@
+.event-details-page {
+    padding: 20px;
+  }
+  
+  .event-category {
+    margin-bottom: 20px;
+  }
+  
+  .event-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .event-item {
+    width: 300px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .event-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+  
+  .event h3 {
+    margin-top: 0;
+  }

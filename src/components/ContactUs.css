@@ -1,0 +1,33 @@
+.contact-page {
+    padding: 20px;
+  }
+  
+  .contact-page form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .contact-page input,
+  .contact-page textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+  }
+  
+  .contact-page button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .social-links {
+    margin-top: 20px;
+  }
+  
+  .social-links a {
+    margin: 0 10px;
+    font-size: 1.5em;
+  }

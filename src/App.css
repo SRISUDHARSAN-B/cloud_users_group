@@ -1,0 +1,25 @@
+/* src/App.css */
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  display: flex; /* Add flexbox */
+  flex-direction: column; /* Stack children vertically */
+  min-height: 100vh; /* Ensure the App takes up at least the full viewport height */
+}
+
+/* src/components/Footer.css */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: auto; /* Push the footer to the bottom */
+  width: 100%;
+}
+
+/* Other CSS remains the same */
+
+/* example of another component */
+.home-page{
+  padding-bottom: 50px; /* add padding so that content does not overlap the footer*/
+}
